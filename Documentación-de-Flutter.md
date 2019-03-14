@@ -5,3 +5,4 @@
 * [Catálogo de widgets (Diseño de UI)](https://flutter.dev/docs/development/ui/widgets)
 * [Listado de paquetes de Flutter.](https://pub.dartlang.org/flutter)
 * [Tour del lenguaje Dart.](https://www.dartlang.org/guides/language/language-tour)
+* [Colección de ejemplos avanzados.](https://github.com/Solido/awesome-flutter)
